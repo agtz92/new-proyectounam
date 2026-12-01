@@ -1,8 +1,8 @@
 ---
-title: "Teoría sintética "
+title: 'Teoría sintética: qué es, autores y resumen fácil'
 slug: teoria-sintetica
 featuredimage: /assets/teoriasintetica.jpg
-date: 2020-12-19T06:46:34.134Z
+date: 2026-12-01T20:15:14.559Z
 dificultad: Preparatoria / Universidad
 categoria: Biología
 tags:
@@ -10,20 +10,26 @@ tags:
   - sintettica
   - charles
 short-description: >-
-  Teoría sintética 
+  La teoría sintética une la evolución de Darwin con la genética de Mendel.
+  Conoce qué es, sus autores y sus ideas clave, explicado fácil y paso a paso.
+mk1: >-
+  La teoría sintética, también llamada síntesis neodarwiniana, es la propuesta
+  que combina la teoría de la evolución de Charles Darwin con la genética de
+  Mendel. Explica que la evolución resulta de la variación genética y la
+  selección natural. Julian Huxley propuso el término en 1942.
 
 
-  La combinación de la teoría de la evolución de Charles Darwin (1809-1882) con los principios de la genética mendeliana se conoce como la síntesis neodarwiniana
-mk1: La combinación de la teoría de la evolución de Charles Darwin (1809-1882)
-  con los principios de la genética mendeliana se conoce como la síntesis
-  neodarwiniana o la teoría sintética de la evolución.
-mk2: " Esta teoría intenta relacionar la teoría de la evolución con la
-  paleontología, la sistemática y la genética. Los principales representantes de
-  las síntesis fueron el genetista Theodosius Dobzhansky (1900-1975), el zoólogo
-  Ernst Mayr (1904-2005), el paleontólogo George G. Simpson (1902-1984) y el
-  botánico George Ledyard Stebbins, todos ellos de los Estados Unidos, y el
-  zoólogo Julian Huxley (1887-1975) de Inglaterra."
-mk3: 'Dobzhansky propuso que la evolución puede percibirse como un cambio de
+  En este artículo verás qué relación tiene con la paleontología (el estudio de
+  los fósiles) y la sistemática (la clasificación de los seres vivos). También
+  conocerás a sus principales representantes: Dobzhansky, Mayr, Simpson,
+  Stebbins y Huxley, y lo que aportó cada uno.
+
+
+  Además, revisamos por qué algunos aspectos de la teoría se discuten hoy y por
+  qué sus principios básicos siguen en pie.
+mk2: ' Esta teoría intenta relacionar la teoría de la evolución con la paleontología, la sistemática y la genética. Los principales representantes de las síntesis fueron el genetista Theodosius Dobzhansky (1900-1975), el zoólogo Ernst Mayr (1904-2005), el paleontólogo George G. Simpson (1902-1984) y el botánico George Ledyard Stebbins, todos ellos de los Estados Unidos, y el zoólogo Julian Huxley (1887-1975) de Inglaterra.'
+mk3: >-
+  Dobzhansky propuso que la evolución puede percibirse como un cambio de
   frecuencias génicas en el seno de una población. Mayr propuso, en su libro
   Sistemática y origen de las especies, dos nociones que permiten comprender
   cómo se forman las nuevas especies: el concepto biológico de especie y el
@@ -32,7 +38,7 @@ mk3: 'Dobzhansky propuso que la evolución puede percibirse como un cambio de
   evolución de las especies resulta de la interacción entre la variación
   genética que se origina en la recombinación de alelos y las mutaciones, y la
   selección natural. Huxley, hijo de Thomas "el bulldog" de Darwin y hermano del
-  escritor Aldous, propuso en 1942 el término "síntesis".'
+  escritor Aldous, propuso en 1942 el término "síntesis".
 mk4: >-
   Durante los pasados 60 años, la teoría sintética ha dominado el pensamiento
   científico acerca del proceso de evolución y ha sido enormemente productora de
@@ -41,7 +47,7 @@ mk4: >-
 
 
   <br/>
-mk5: >-
+mk5: >
   Algunos aspectos de la teoría sintética fueron puestos en tela de juicio
   recientemente, en parte como resultado de nuevos avances en el conocimiento de
   los mecanismos genéticos producidos por los rápidos progresos en biología
@@ -52,7 +58,52 @@ mk5: >-
   los principios básicos de la teoría sintética. 
 
 
-  En cambio, prometen proporcionarnos una comprensión mayor que la actual acerca de los mecanismos evolutivos. Ernst Mayr define al darwinismo como una concepción opuesta al finalismo que otorga a la selección natural un papel importante en la evolución, como una nueva visión del mundo, como anticreacionismo y como nueva metodología. Según Mayr las especies además de constituir las unidades básicas de clasificación representan también las unidades básicas de la evolución.
+  En cambio, prometen proporcionarnos una comprensión mayor que la actual acerca
+  de los mecanismos evolutivos. Ernst Mayr define al darwinismo como una
+  concepción opuesta al finalismo que otorga a la selección natural un papel
+  importante en la evolución, como una nueva visión del mundo, como
+  anticreacionismo y como nueva metodología. Según Mayr las especies además de
+  constituir las unidades básicas de clasificación representan también las
+  unidades básicas de la evolución.
+
+
+  ## Preguntas frecuentes
+
+
+  ### ¿La teoría sintética sigue vigente?
+
+
+  Según el artículo, la teoría sintética dominó el pensamiento científico sobre
+  la evolución durante unos 60 años. Hoy algunos aspectos se discuten, sobre
+  todo el ritmo y los mecanismos del cambio macroevolutivo y el papel del azar,
+  pero esas controversias no afectan sus principios básicos.
+
+
+  ### ¿Qué aportó Ernst Mayr a la teoría sintética?
+
+
+  Mayr propuso en su libro Sistemática y origen de las especies el concepto
+  biológico de especie y el modelo de especiación geográfica. Además, planteó
+  que las especies son las unidades básicas de la clasificación y también de la
+  evolución.
+
+
+  ### ¿Qué es la variación genética en la teoría sintética?
+
+
+  Es la diferencia entre individuos que surge de la recombinación de alelos (las
+  distintas versiones de un mismo gen) y de las mutaciones. Para los defensores
+  de la teoría sintética, esa variación, junto con la selección natural, explica
+  cómo cambian las especies.
+
+
+  ### ¿Qué relación tiene la paleontología con la teoría sintética?
+
+
+  La teoría intenta relacionar la evolución con la paleontología, la sistemática
+  y la genética. George G. Simpson aplicó a los fósiles las ideas de Dobzhansky
+  sobre la evolución, lo que mostró cómo la genética podía explicar el registro
+  fósil.
 ---
 
 
